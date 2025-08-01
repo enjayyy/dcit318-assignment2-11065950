@@ -1,32 +1,25 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace OOP_demo
 {
-    public class InterfaceClass
+    public interface IMovable
     {
-        public interface IMovable
-        {
-            void Move();
-        }
+        void Move();
+    }
 
-        public class Car : IMovable
+    public class Car : IMovable
+    {
+        public void Move()
         {
-            public void Move()
-            {
-                Console.WriteLine("Car is moving");
-            }
+            Console.WriteLine("Car is moving");
         }
+    }
 
-        public class Bicycle : IMovable
+    public class Bicycle : IMovable
+    {
+        public void Move()
         {
-            public void Move()
-            {
-                Console.WriteLine("Bicycle is moving");
-            }
+            Console.WriteLine("Bicycle is moving");
         }
     }
 }
